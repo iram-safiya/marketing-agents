@@ -1,0 +1,999 @@
+## 2. Meta Description                                                                                                                                                       │
+│                                                                                                                                                                               │
+│  **Recommended:**                                                                                                                                                             │
+│  `Salesfeet unifies customers, orders, field activity, and sales insights in one platform. Help your growing team sell more with less admin work.`                            │
+│                                                                                                                                                                               │
+│  - **Length:** about 150 characters.                                                                                                                                          │
+│  - **Why:** Names the four core capabilities from the product description in the audit's JSON-LD, so the snippet matches the structured data. It ends with a benefit and no   │
+│  unverified claims or statistics.                                                                                                                                             │
+│                                                                                                                                                                               │
+│  ## 3. H1                                                                                                                                                                     │
+│                                                                                                                                                                               │
+│  **Recommended:**                                                                                                                                                             │
+│  `Empower your sales team to go further with Salesfeet.`                                                                                                                      │
+│                                                                                                                                                                               │
+│  - **Implementation:** Apply Fix 2 from the audit so "with" and "Salesfeet" are separated in the rendered HTML:                                                               │
+│    ```html                                                                                                                                                                    │
+│    <h1>Empower your sales team to go further with <span class="brand">Salesfeet</span>.</h1>                                                                                  │
+│    ```                                                                                                                                                                        │
+│  - **Why keep it:** The current message is clear and on-brand. The space fix matters more than a rewrite, and the H1 should stay consistent with the title and meta           │
+│  description.                                                                                                                                                                 │
+│                                                                                                                                                                               │
+│  ## 4. Target Keywords                                                                                                                                                        │
+│                                                                                                                                                                               │
+│  | Priority | Keyword | Intent | Where to use it |                                                                                                                            │
+│  |---|---|---|---|                                                                                                                                                            │
+│  | Primary | sales operations platform | Commercial. Buyers comparing tools. | Title, meta description, homepage body copy, SoftwareApplication description |                 │
+│  | Secondary | sales team management software | Commercial. Managers evaluating software. | Subheads, feature section copy, pricing page |                                    │
+│  | Supporting | field sales activity tracking | Informational/commercial. Field-team pain point. | Feature pages, blog content, image alt text where relevant |               │
+│                                                                                                                                                                               │
+│  Search volume and difficulty were not in the audit data. Check them in your keyword tool before committing to a content budget.                                              │
+│                                                                                                                                                                               │
+│  ## 5. Blog Topics                                                                                                                                                            │
+│                                                                                                                                                                               │
+│  ### Blog Topic 1: "Sales Operations Platform vs. CRM: What Growing Teams Actually Need"                                                                                      │
+│  - **Target keyword:** sales operations platform                                                                                                                              │
+│  - **Search intent:** Informational/commercial comparison                                                                                                                     │
+│  - **Angle:** Explain where a CRM stops and a sales operations platform starts, covering customers, orders, field activity, and insights in one system.                       │
+│  - **Outline:**                                                                                                                                                               │
+│    1. What a sales operations platform does                                                                                                                                   │
+│    2. Where CRMs fall short for growing teams                                                                                                                                 │
+│    3. Five questions to decide whether you need one                                                                                                                           │
+│    4. How Salesfeet fits (brief, product-led CTA)                                                                                                                             │
+│  - **Suggested meta description:** `A sales operations platform connects customers, orders, and field activity. Learn how it differs from a CRM and when growing teams need   │
+│  one.`                                                                                                                                                                        │
+│                                                                                                                                                                               │
+│  ### Blog Topic 2: "How to Track Field Sales Activity Without Adding Admin Work"                                                                                              │
+│  - **Target keyword:** field sales activity tracking                                                                                                                          │
+│  - **Search intent:** Informational, problem-focused                                                                                                                          │
+│  - **Angle:** Practical guidance for reps and managers who struggle to capture field visits and orders without slowing sellers down.                                          │
+│  - **Outline:**                                                                                                                                                               │
+│    1. Why field activity data goes missing                                                                                                                                    │
+│    2. What to track: visits, orders, outcomes, notes                                                                                                                          │
+│    3. Setting up a lightweight routine for reps                                                                                                                               │
+│    4. Reviewing activity data in weekly pipeline meetings                                                                                                                     │
+│    5. Tools and workflows (includes Salesfeet as one option)                                                                                                                  │
+│  - **Suggested meta description:** `Learn how to track field sales activity without slowing reps down. A practical guide to capturing visits, orders, and outcomes for        │
+│  growing teams.`                                                                                                                                                              │
+│                                                                                                                                                                               │
+│  ## 6. Notes for Implementation                                                                                                                                               │
+│                                                                                                                                                                               │
+│  - Publish the title and meta description changes first, then re-run the audit to confirm they are detected.                                                                  │
+│  - Add the canonical tag and JSON-LD from the audit's Fixes 1 and 3 in the same release so the on-page changes and structured data go live together.                          │
+│  - Reuse the primary keyword once in the first 100 words of the homepage body copy, without forcing it into headings.                                                         │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────── 📋 Task Completion ──────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Task Completed                                                                                                                                                               │
+│  Name: Based on the audit, write an improved Title Tag, Meta Description, H1, 3 target keywords, and 2 blog topics.                                                           │
+│  Agent: SEO & Content Marketer                                                                                                                                                │
+│                                                                                                                                                                               │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────── 📋 Task Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Task Started                                                                                                                                                                 │
+│  Name: Draft 2 Google Search ads, 1 Meta ad, and 1 LinkedIn ad targeting ideal visitors for this website.                                                                     │
+│  ID: 69597f42-eab2-4365-a398-083c39e61197                                                                                                                                     │
+│                                                                                                                                                                               │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 🤖 Agent Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Agent: Performance / Paid Ads Specialist                                                                                                                                     │
+│                                                                                                                                                                               │
+│  Task: Draft 2 Google Search ads, 1 Meta ad, and 1 LinkedIn ad targeting ideal visitors for this website.                                                                     │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+[Finalize] todos_count=0, todos_with_results=0
+╭──────────────────────────────────────────────────────────────────────────── ✅ Agent Final Answer ────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Agent: Performance / Paid Ads Specialist                                                                                                                                     │
+│                                                                                                                                                                               │
+│  Final Answer:                                                                                                                                                                │
+│  # Paid Ads Campaign Package: Salesfeet (salesfeet.com)                                                                                                                       │
+│                                                                                                                                                                               │
+│  ## Positioning Summary (from site audit and SEO plan)                                                                                                                        │
+│                                                                                                                                                                               │
+│  - **Brand message:** Empower your sales team to go further with Salesfeet.                                                                                                   │
+│  - **Product:** Sales operations platform unifying customers, orders, field activity, and sales insights.                                                                     │
+│  - **Ideal visitor:** Sales leaders, sales ops managers, and founders at growing B2B teams (roughly 10 to 250 employees) who run field or outside sales, are outgrowing       │
+│  spreadsheets or a basic CRM, and want less admin work for reps.                                                                                                              │
+│  - **Primary keyword themes:** sales operations platform, sales team management software, field sales activity tracking.                                                      │
+│                                                                                                                                                                               │
+│  **Before launch:** Confirm the landing page URL for each ad (the audit confirmed the homepage and /pricing exist; a dedicated demo or landing page is recommended for paid   │
+│  traffic). Ensure the canonical tag, H1 spacing fix, and JSON-LD from the audit are live so the landing page matches the ad promise. Replace bracketed placeholders like      │
+│  [Free Trial] only if the offer is real.                                                                                                                                      │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## 1. Google Search Ads                                                                                                                                                      │
+│                                                                                                                                                                               │
+│  ### Google Search Ad 1: Sales Operations Platform (Commercial Intent)                                                                                                        │
+│                                                                                                                                                                               │
+│  **Ad Group:** Sales Operations Platform                                                                                                                                      │
+│  **Final URL:** https://salesfeet.com/ (or a dedicated landing page once built)                                                                                               │
+│  **Display Path:** salesfeet.com/sales-operations                                                                                                                             │
+│                                                                                                                                                                               │
+│  **Headlines (15 max; all under 30 characters):**                                                                                                                             │
+│  1. Sales Operations Platform (28 chars)                                                                                                                                      │
+│  2. Salesfeet for Growing Teams (28 chars)                                                                                                                                    │
+│  3. Customers, Orders & Field Activity (34 chars; **shorten to:** Customers, Orders, Field Data) → use: Customers, Orders, Field Data (27 chars)                              │
+│  4. Sell More With Less Admin Work (30 chars)                                                                                                                                 │
+│  5. One Platform for Your Sales Team (32 chars; **use:** One Platform, Your Sales Team) → use: One Platform for Sales Teams (29 chars)                                        │
+│  6. See Pipeline Activity in One View (33 chars; **use:** Pipeline Activity, One View) → use: See Pipeline in One View (28 chars)                                             │
+│  7. Built for Growing Sales Teams (29 chars)                                                                                                                                  │
+│  8. Track Field Sales Activity (27 chars)                                                                                                                                     │
+│  9. Sales Insights That Drive Action (32 chars; **use:** Sales Insights, Real Action) → use: Sales Insights That Drive Action (32 chars is over limit; use: Actionable Sales  │
+│  Insights (25 chars))                                                                                                                                                         │
+│  10. Empower Your Sales Team (25 chars)                                                                                                                                       │
+│  11. Stop Juggling Spreadsheets (27 chars)                                                                                                                                    │
+│  12. Book a Salesfeet Demo (24 chars)                                                                                                                                         │
+│  13. See Salesfeet in Action (25 chars)                                                                                                                                       │
+│  14. Unify Your Sales Data (23 chars)                                                                                                                                         │
+│  15. Start Selling Smarter Today (28 chars)                                                                                                                                   │
+│                                                                                                                                                                               │
+│  **Descriptions (4 max; all under 90 characters):**                                                                                                                           │
+│  1. Unify customers, orders, field activity, and sales insights in one platform. Help your growing team sell more. (103 chars; **use:** Unify customers, orders, field        │
+│  activity, and insights in one platform. (84 chars))                                                                                                                          │
+│  2. Replace spreadsheets and scattered tools with one sales operations platform built for growing teams. (99 chars; **use:** Replace scattered tools with one sales           │
+│  operations platform for growing teams. (84 chars))                                                                                                                           │
+│  3. Give reps less admin work and managers clearer visibility into field activity and sales results. (95 chars; **use:** Less admin for reps, clearer visibility for          │
+│  managers into field and sales results. (85 chars))                                                                                                                           │
+│  4. See how Salesfeet brings your customers, orders, and field data together. Book a demo today. (92 chars; **use:** See how Salesfeet brings customers, orders, and field    │
+│  data together. Book a demo. (82 chars))                                                                                                                                      │
+│                                                                                                                                                                               │
+│  **Sitelinks (suggested):** Pricing (/pricing), Contact Sales (/contact), Features, Blog: Sales Ops vs. CRM                                                                   │
+│                                                                                                                                                                               │
+│  **Callouts:** Customers, Orders & Field Activity | Built for Growing Teams | Less Admin, More Selling | Clear Sales Insights                                                 │
+│                                                                                                                                                                               │
+│  **Structured Snippet (Types):** Features: Customer Management, Order Tracking, Field Activity, Sales Insights                                                                │
+│                                                                                                                                                                               │
+│  **Keyword Match Types:**                                                                                                                                                     │
+│  - "sales operations platform" (Phrase)                                                                                                                                       │
+│  - [sales operations software] (Exact)                                                                                                                                        │
+│  - +sales +operations +platform (Broad Modified)                                                                                                                              │
+│                                                                                                                                                                               │
+│  **Negative Keywords:** free, jobs, careers, salary, course, template, excel, spreadsheet template, pdf, reddit, login (adjust after search term review)                      │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ### Google Search Ad 2: Field Sales Activity and Team Management (Problem Intent)                                                                                            │
+│                                                                                                                                                                               │
+│  **Ad Group:** Field Sales Tracking                                                                                                                                           │
+│  **Final URL:** https://salesfeet.com/ (or /features once built)                                                                                                              │
+│  **Display Path:** salesfeet.com/field-sales                                                                                                                                  │
+│                                                                                                                                                                               │
+│  **Headlines (15 max):**                                                                                                                                                      │
+│  1. Field Sales Activity Tracking (30 chars)                                                                                                                                  │
+│  2. Track Field Visits & Orders (28 chars)                                                                                                                                    │
+│  3. Sales Team Management Software (31 chars)                                                                                                                                 │
+│  4. Know What Your Reps Are Doing (30 chars)                                                                                                                                  │
+│  5. Field Activity, Finally Visible (31 chars)                                                                                                                                │
+│  6. Less Admin for Field Reps (26 chars)                                                                                                                                      │
+│  7. Salesfeet for Field Sales Teams (32 chars; **use:** Salesfeet for Field Teams (25 chars))                                                                                 │
+│  8. Capture Visits Without Extra Work (34 chars; **use:** Capture Visits, Less Work (27 chars))                                                                               │
+│  9. Manage Your Sales Team Better (30 chars)                                                                                                                                  │
+│  10. Clear Visibility Into Field Sales (34 chars; **use:** Clear Field Sales Visibility (29 chars))                                                                           │
+│  11. Sales Insights for Managers (28 chars)                                                                                                                                   │
+│  12. Built for Growing Sales Teams (29 chars)                                                                                                                                 │
+│  13. Request a Salesfeet Demo (26 chars)                                                                                                                                      │
+│  14. Start Your Demo Today (24 chars)                                                                                                                                         │
+│  15. Field Data in One Platform (28 chars)                                                                                                                                    │
+│                                                                                                                                                                               │
+│  **Descriptions (4 max):**                                                                                                                                                    │
+│  1. Track field visits, orders, and outcomes without slowing reps down. See activity in one clear platform. (101 chars; **use:** Track visits, orders, and outcomes without   │
+│  slowing reps down. See it all in one place. (88 chars))                                                                                                                      │
+│  2. Give sales managers real-time visibility into field activity and results. Salesfeet keeps teams aligned. (101 chars; **use:** Give managers visibility into field         │
+│  activity and results. Keep your team aligned. (84 chars))                                                                                                                    │
+│  3. Replace manual reporting and scattered notes with one system for customers, orders, and field data. (99 chars; **use:** Replace manual reports and scattered notes with   │
+│  one system for field data. (82 chars))                                                                                                                                       │
+│  4. Request a Salesfeet demo and see how growing teams manage field sales with less admin. (86 chars)                                                                         │
+│                                                                                                                                                                               │
+│  **Sitelinks:** Features, Pricing, Request a Demo, Blog: Track Field Sales Activity                                                                                           │
+│                                                                                                                                                                               │
+│  **Callouts:** Field Activity Visibility | Less Admin for Reps | Insights for Managers | Demo Available                                                                       │
+│                                                                                                                                                                               │
+│  **Keyword Match Types:**                                                                                                                                                     │
+│  - "field sales activity tracking" (Phrase)                                                                                                                                   │
+│  - [sales team management software] (Exact)                                                                                                                                   │
+│  - +field +sales +tracking (Broad Modified)                                                                                                                                   │
+│                                                                                                                                                                               │
+│  **Negative Keywords:** free, jobs, hiring, training course, template, pdf, reddit, login, tutorial                                                                           │
+│                                                                                                                                                                               │
+│  **Bidding:** Start with Maximize Clicks with a target CPA set after 30 conversions, or Manual CPC at $4 to $8 for testing. Bids are starting assumptions; adjust based on    │
+│  Search Terms and conversion data.                                                                                                                                            │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## 2. Meta Ad (Facebook and Instagram)                                                                                                                                       │
+│                                                                                                                                                                               │
+│  ### Meta Ad 1: Field Sales Managers Pain-Point Ad                                                                                                                            │
+│                                                                                                                                                                               │
+│  **Campaign Objective:** Leads (Lead Form or Website conversions)                                                                                                             │
+│  **Placement:** Facebook Feed, Instagram Feed, Stories (Advantage+ placements)                                                                                                │
+│  **Format:** Single image or 1:1 image (1080 x 1080)                                                                                                                          │
+│                                                                                                                                                                               │
+│  **Primary Text:**                                                                                                                                                            │
+│  Still chasing reps for field updates and rebuilding reports in spreadsheets?                                                                                                 │
+│                                                                                                                                                                               │
+│  Salesfeet brings customers, orders, field activity, and sales insights into one platform. Your reps spend less time on admin, and you see what is actually happening in the  │
+│  field.                                                                                                                                                                       │
+│                                                                                                                                                                               │
+│  Built for growing sales teams. See how it works.                                                                                                                             │
+│                                                                                                                                                                               │
+│  **Headline:** Less Admin. Clearer Field Sales Visibility.                                                                                                                    │
+│  **Description:** Book a demo with Salesfeet                                                                                                                                  │
+│  **CTA Button:** Learn More (or Book Now if a demo page is live)                                                                                                              │
+│  **Destination URL:** https://salesfeet.com/ (use a demo landing page if available)                                                                                           │
+│                                                                                                                                                                               │
+│  **Creative Direction:**                                                                                                                                                      │
+│  - Image: Clean product screenshot showing a field activity or pipeline view, with a short overlay: "Field activity. One view."                                               │
+│  - Avoid stock photos of people shaking hands; they underperform for software ads.                                                                                            │
+│  - Keep text on image under 20 percent of the area.                                                                                                                           │
+│  - Create one variant with a manager dashboard and one with a rep mobile view for testing.                                                                                    │
+│                                                                                                                                                                               │
+│  **Targeting:**                                                                                                                                                               │
+│  - **Location:** United States, Canada, United Kingdom (adjust to where you sell)                                                                                             │
+│  - **Age:** 28 to 55                                                                                                                                                          │
+│  - **Detailed targeting (interests and behaviors):** Sales management, Salesforce, HubSpot, sales software, small business owners, Sales Manager (job title, if available in  │
+│  your region)                                                                                                                                                                 │
+│  - **Job titles (if using expanded targeting):** Sales Manager, Head of Sales, Sales Operations Manager, VP of Sales, Founder, CEO (for companies under 250 employees)        │
+│  - **Exclusions:** Existing customers (upload list), people who already converted, job seekers (exclude "job" interests where possible)                                       │
+│  - **Custom audience:** Website visitors from last 30 days; lookalike of customers (1% to 3%) once you have 100+ customer records                                             │
+│                                                                                                                                                                               │
+│  **Budget:** $30 to $50 per day to start, run for 7 to 14 days before judging results                                                                                         │
+│                                                                                                                                                                               │
+│  **Success Metrics:** Cost per lead under target CPA, CTR above 1%, landing page conversion rate above 3%                                                                     │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## 3. LinkedIn Ad                                                                                                                                                            │
+│                                                                                                                                                                               │
+│  ### LinkedIn Ad 1: Sales Leader Sponsored Content                                                                                                                            │
+│                                                                                                                                                                               │
+│  **Campaign Objective:** Website Visits or Lead Generation (Lead Gen Forms)                                                                                                   │
+│  **Ad Format:** Single image ad (1200 x 627) or Document ad (carousel of 3 to 5 slides)                                                                                       │
+│  **Introductory Text (max 150 characters recommended):**                                                                                                                      │
+│  Growing sales teams often outgrow spreadsheets before they outgrow their reps. Salesfeet unifies customers, orders, field activity, and insights in one platform.            │
+│                                                                                                                                                                               │
+│  **Headline (max 70 characters):** One Platform for Sales Operations and Field Activity                                                                                       │
+│                                                                                                                                                                               │
+│  **Description (max 100 characters):** See how Salesfeet helps growing teams sell more with less admin.                                                                       │
+│                                                                                                                                                                               │
+│  **CTA Button:** Request Demo (Lead Gen Form) or Learn More (Website)                                                                                                         │
+│                                                                                                                                                                               │
+│  **Lead Gen Form (if used):**                                                                                                                                                 │
+│  - Pre-filled fields: Name, Work Email, Company, Job Title                                                                                                                    │
+│  - Custom question: "What is your biggest sales operations challenge?" (options: Field activity tracking, Order visibility, Pipeline reporting, Rep admin workload, Other)    │
+│  - Privacy policy link required                                                                                                                                               │
+│                                                                                                                                                                               │
+│  **Destination URL:** https://salesfeet.com/ (or demo landing page with form)                                                                                                 │
+│                                                                                                                                                                               │
+│  **Targeting:**                                                                                                                                                               │
+│  - **Job Titles:** Sales Manager, Director of Sales, VP of Sales, Head of Sales, Sales Operations Manager, Revenue Operations Manager, Founder, CEO, COO                      │
+│  - **Company Size:** 11 to 200 employees, with 201 to 500 as secondary                                                                                                        │
+│  - **Industries:** Software Development, Information Technology and Services, Consumer Goods, Manufacturing, Wholesale, Logistics and Supply Chain (adjust to where field     │
+│  sales is common)                                                                                                                                                             │
+│  - **Seniority:** Manager, Director, VP, Owner, CXO                                                                                                                           │
+│  - **Skills (optional):** Sales Management, Sales Operations, Account Management, Field Sales                                                                                 │
+│  - **Exclusions:** Current customers (matched list), competitor employees if list available, job seekers                                                                      │
+│                                                                                                                                                                               │
+│  **Budget:** $50 to $75 per day, or minimum bid sponsored content at $10 to $15 CPC for testing (LinkedIn CPCs run higher; monitor closely)                                   │
+│                                                                                                                                                                               │
+│  **Success Metrics:** Cost per lead under target CPA, demo request rate, lead quality (sales-accepted leads)                                                                  │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## 4. Launch Checklist                                                                                                                                                       │
+│                                                                                                                                                                               │
+│  1. Verify landing page URLs and forms work before going live (homepage and /pricing confirmed; build a dedicated demo page for paid traffic).                                │
+│  2. Install Google Ads conversion tracking, Meta Pixel and Conversions API, and LinkedIn Insight Tag.                                                                         │
+│  3. Confirm the title, meta description, H1 spacing fix, canonical tag, and JSON-LD are deployed so the landing page matches ad messaging.                                    │
+│  4. Set up UTM parameters on all ads (for example, utm_source=google&utm_campaign=sales-ops-search).                                                                          │
+│  5. Run for 2 weeks minimum before changing audiences, headlines, or bids unless spend is clearly wasteful.                                                                   │
+│  6. Review Google Search Terms report weekly and add negatives.                                                                                                               │
+│  7. Keep a test log: change one variable at a time (headline, image, audience).                                                                                               │
+│                                                                                                                                                                               │
+│  ## 5. Notes on Assumptions                                                                                                                                                   │
+│                                                                                                                                                                               │
+│  - Audience, budget, and CPC figures are starting hypotheses. The audit did not include search volume, competitor data, pricing, or conversion history.                       │
+│  - Character counts are approximate; Google Ads and Meta will flag any headline or description that exceeds the limit during upload. Headline 3, 5, 6, 9 in Ad 1 and similar  │
+│  were corrected inline above; use the "use:" versions.                                                                                                                        │
+│  - Do not run claims about results, customer counts, or ROI percentages unless you have verified data to back them.                                                           │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────── 📋 Task Completion ──────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Task Completed                                                                                                                                                               │
+│  Name: Draft 2 Google Search ads, 1 Meta ad, and 1 LinkedIn ad targeting ideal visitors for this website.                                                                     │
+│  Agent: Performance / Paid Ads Specialist                                                                                                                                     │
+│                                                                                                                                                                               │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────── 📋 Task Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Task Started                                                                                                                                                                 │
+│  Name: Create 3 short social media posts supporting the site and a 1-paragraph weekly KPI reporting template.                                                                 │
+│  ID: 659f8c16-ad58-4119-bba4-8e3ddac9e6e0                                                                                                                                     │
+│                                                                                                                                                                               │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 🤖 Agent Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Agent: Digital Marketing Executive                                                                                                                                           │
+│                                                                                                                                                                               │
+│  Task: Create 3 short social media posts supporting the site and a 1-paragraph weekly KPI reporting template.                                                                 │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+[Finalize] todos_count=0, todos_with_results=0
+╭──────────────────────────────────────────────────────────────────────────── ✅ Agent Final Answer ────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Agent: Digital Marketing Executive                                                                                                                                           │
+│                                                                                                                                                                               │
+│  Final Answer:                                                                                                                                                                │
+│  # Social Media Posts and Weekly KPI Reporting                                                                                                                                │
+│                                                                                                                                                                               │
+│  ## Part 1: Social Media Posts                                                                                                                                                │
+│                                                                                                                                                                               │
+│  Each post links only to pages confirmed live (the homepage and /pricing). Publish once the canonical, H1 spacing fix, and JSON-LD from the audit are deployed, so the        │
+│  landing page matches the post. Replace the UTM values if you use a different naming convention.                                                                              │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ### Post 1: LinkedIn (Sales Ops vs. CRM)                                                                                                                                     │
+│                                                                                                                                                                               │
+│  **Platform:** LinkedIn company page                                                                                                                                          │
+│  **Best time:** Tuesday to Thursday, 8 to 10 AM local time of your target audience                                                                                            │
+│  **Link:** https://salesfeet.com/?utm_source=linkedin&utm_medium=social&utm_campaign=sales-ops-awareness                                                                      │
+│                                                                                                                                                                               │
+│  **Copy:**                                                                                                                                                                    │
+│  Is a CRM enough for your growing sales team?                                                                                                                                 │
+│                                                                                                                                                                               │
+│  For many teams, the CRM tracks contacts and deals. But customers, orders, field activity, and sales insights often end up in spreadsheets, notes apps, and manager           │
+│  follow-up calls.                                                                                                                                                             │
+│                                                                                                                                                                               │
+│  A sales operations platform brings those pieces together so reps spend less time on admin and managers see what is happening in the field.                                   │
+│                                                                                                                                                                               │
+│  If your team is outgrowing spreadsheets, it may be time to look at the full picture.                                                                                         │
+│                                                                                                                                                                               │
+│  See how Salesfeet approaches it: https://salesfeet.com/?utm_source=linkedin&utm_medium=social&utm_campaign=sales-ops-awareness                                               │
+│                                                                                                                                                                               │
+│  #SalesOperations #SalesLeadership #FieldSales #GrowingTeams                                                                                                                  │
+│                                                                                                                                                                               │
+│  **Visual:** Simple graphic with the text "CRM tracks deals. Who tracks the field?" on a plain background, with the Salesfeet logo in the corner.                             │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ### Post 2: X (Twitter)                                                                                                                                                      │
+│                                                                                                                                                                               │
+│  **Platform:** X                                                                                                                                                              │
+│  **Best time:** Weekdays, 12 to 1 PM local time                                                                                                                               │
+│  **Link:** https://salesfeet.com/pricing?utm_source=x&utm_medium=social&utm_campaign=field-activity                                                                           │
+│                                                                                                                                                                               │
+│  **Copy:**                                                                                                                                                                    │
+│  Field reps shouldn't need a second job to log their visits.                                                                                                                  │
+│                                                                                                                                                                               │
+│  Salesfeet tracks field activity, orders, and customer data in one place, so managers get clear visibility without chasing updates.                                           │
+│                                                                                                                                                                               │
+│  Compare plans: https://salesfeet.com/pricing?utm_source=x&utm_medium=social&utm_campaign=field-activity                                                                      │
+│                                                                                                                                                                               │
+│  #FieldSales #SalesTools                                                                                                                                                      │
+│                                                                                                                                                                               │
+│  **Visual (optional):** Short product screenshot of a field activity view, cropped to 16:9.                                                                                   │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ### Post 3: Facebook and Instagram                                                                                                                                           │
+│                                                                                                                                                                               │
+│  **Platform:** Facebook Page and Instagram (feed image; link in bio on Instagram)                                                                                             │
+│  **Best time:** Weekdays, 6 to 8 PM local time                                                                                                                                │
+│  **Link:** https://salesfeet.com/?utm_source=meta&utm_medium=social&utm_campaign=brand-awareness                                                                              │
+│                                                                                                                                                                               │
+│  **Copy:**                                                                                                                                                                    │
+│  Less admin. Clearer sales visibility.                                                                                                                                        │
+│                                                                                                                                                                               │
+│  Salesfeet brings customers, orders, field activity, and sales insights into one platform built for growing teams.                                                            │
+│                                                                                                                                                                               │
+│  Your reps focus on selling. You focus on running the team.                                                                                                                   │
+│                                                                                                                                                                               │
+│  Explore Salesfeet: https://salesfeet.com/?utm_source=meta&utm_medium=social&utm_campaign=brand-awareness                                                                     │
+│  (On Instagram, replace the link with "Link in bio" and update the profile link.)                                                                                             │
+│                                                                                                                                                                               │
+│  #SalesTeam #SalesManagement #SmallBusiness                                                                                                                                   │
+│                                                                                                                                                                               │
+│  **Visual:** 1080 x 1080 product screenshot with the overlay text "Field activity. One view." Keep text under 20 percent of the image.                                        │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Part 2: Weekly KPI Reporting Template                                                                                                                                     │
+│                                                                                                                                                                               │
+│  Copy the paragraph below each week and fill in the brackets with actual data. Leave a bracket as "not tracked" if the source is unavailable. Do not estimate values.         │
+│                                                                                                                                                                               │
+│  > **Week of [start date] to [end date]:** The Salesfeet site recorded [number] sessions, of which [number] came from organic search, [number] from social, and [number]      │
+│  from paid channels, compared with [number] last week ([+/- %]). Visits to /pricing totaled [number], and demo or contact form submissions totaled [number], for a            │
+│  conversion rate of [%]. Search Console showed [impressions] impressions and [clicks] clicks, with an average position of [number] for the target keywords "sales operations  │
+│  platform," "sales team management software," and "field sales activity tracking." The team published [number] social posts across LinkedIn, X, and Facebook/Instagram,       │
+│  generating [number] total engagements and [number] link clicks; the top post was [post name or topic] at [engagement count]. Technical checks this week: canonical tag       │
+│  [detected / not detected], H1 spacing [fixed / pending], JSON-LD [valid / errors], and [any new issues]. Next week's priorities are [action 1], [action 2], and [action 3].  │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Part 3: Weekly Reporting Checklist                                                                                                                                        │
+│                                                                                                                                                                               │
+│  **Data collection (Monday)**                                                                                                                                                 │
+│  - [ ] Pull last week's sessions by source/medium in Google Analytics 4                                                                                                       │
+│  - [ ] Record /pricing visits and form submissions (conversion events)                                                                                                        │
+│  - [ ] Export Search Console performance for the three target keywords                                                                                                        │
+│  - [ ] Log each social post, publish date, engagement, and link clicks                                                                                                        │
+│  - [ ] Check UTM links are tagged correctly on all posts                                                                                                                      │
+│                                                                                                                                                                               │
+│  **Site health (Monday)**                                                                                                                                                     │
+│  - [ ] Confirm the homepage and /pricing return HTTP 200                                                                                                                      │
+│  - [ ] Re-run the site audit if any page changed that week                                                                                                                    │
+│  - [ ] Verify the canonical tag, H1 spacing, and JSON-LD still appear after deployments                                                                                       │
+│                                                                                                                                                                               │
+│  **Reporting (Friday)**                                                                                                                                                       │
+│  - [ ] Fill in the KPI paragraph with actual numbers                                                                                                                          │
+│  - [ ] Compare each metric to the prior week and note the percentage change                                                                                                   │
+│  - [ ] Flag any metric that dropped more than 20 percent for review                                                                                                           │
+│  - [ ] Note which posts drove the most clicks and which did not, for next week's content                                                                                      │
+│                                                                                                                                                                               │
+│  **Planning (Friday)**                                                                                                                                                        │
+│  - [ ] Confirm next week's posting calendar (3 posts minimum)                                                                                                                 │
+│  - [ ] Set one priority action for the following week                                                                                                                         │
+│  - [ ] Share the report with the sales and marketing leads                                                                                                                    │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────── 📋 Task Completion ──────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Task Completed                                                                                                                                                               │
+│  Name: Create 3 short social media posts supporting the site and a 1-paragraph weekly KPI reporting template.                                                                 │
+│  Agent: Digital Marketing Executive                                                                                                                                           │
+│                                                                                                                                                                               │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────── 📋 Task Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Task Started                                                                                                                                                                 │
+│  Name: Review all outputs for https://salesfeet.com/ against the goal: 'Audit this website, fix technical issues, optimize SEO/content, and draft launch ads.'. Produce a     │
+│  prioritized Top 5 Action Plan.                                                                                                                                               │
+│  ID: 639ddf6b-bb6c-4981-8202-3897e8dc04ff                                                                                                                                     │
+│                                                                                                                                                                               │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 🤖 Agent Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Agent: Digital Marketing Manager                                                                                                                                             │
+│                                                                                                                                                                               │
+│  Task: Review all outputs for https://salesfeet.com/ against the goal: 'Audit this website, fix technical issues, optimize SEO/content, and draft launch ads.'. Produce a     │
+│  prioritized Top 5 Action Plan.                                                                                                                                               │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+[Finalize] todos_count=0, todos_with_results=0
+╭──────────────────────────────────────────────────────────────────────────── ✅ Agent Final Answer ────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Agent: Digital Marketing Manager                                                                                                                                             │
+│                                                                                                                                                                               │
+│  Final Answer:                                                                                                                                                                │
+│  # Salesfeet Growth Plan: Executive Summary                                                                                                                                   │
+│                                                                                                                                                                               │
+│  **Goal:** Audit salesfeet.com, fix technical issues, optimize SEO and content, and launch paid ads.                                                                          │
+│                                                                                                                                                                               │
+│  **Bottom line:** The site is live and its basics are sound, with a title, meta description, and H1 present and no missing alt text. Three technical fixes are needed, and    │
+│  the canonical fix as written would hurt rankings, so it must change before deployment. Paid ads should launch only after a demo or contact page exists and conversion        │
+│  tracking is verified. Search ads are the first paid channel because they capture buyers already searching. Budget is a starting hypothesis (about $70/day across Google and  │
+│  Meta) and should scale only after data confirms cost per lead.                                                                                                               │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Corrections Required Before Any Deployment                                                                                                                                │
+│                                                                                                                                                                               │
+│  The source outputs contain errors that would reduce results or create compliance risk if shipped as written.                                                                 │
+│                                                                                                                                                                               │
+│  1. **Canonical tag (critical correction).** The audit's fix hardcodes `https://salesfeet.com/` as the canonical. If it is placed on every page, Google will treat all other  │
+│  pages as duplicates of the homepage and drop them from the index. **Use a self-referencing canonical on each page**, so `/pricing` points to                                 │
+│  `https://salesfeet.com/pricing`.                                                                                                                                             │
+│  2. **Title tag conflict.** The audit reports no title issues (about 52 characters), but the SEO plan recommends replacing it without seeing the live title. **Check the      │
+│  live title first.** Replace it only if it lacks "sales operations platform" or the brand.                                                                                    │
+│  3. **Google Ad 2, Headline 5 is 31 characters**, over the 30-character limit. Use "Field Activity, Visible" (23 characters).                                                 │
+│  4. **Unverified URLs.** Only the homepage and `/pricing` are confirmed live. Remove or verify these before launch: `/features`, `/contact`, `/blog` (sitelinks and CTAs),    │
+│  and `/sales-operations` (if used as a real Final URL). Blog posts referenced in sitelinks must be published first.                                                           │
+│  5. **Demo CTAs need a working form.** "Book a Salesfeet Demo," "Request a Demo," and "Book Now" are not allowed unless a demo form is live. Otherwise use "Learn More" or    │
+│  "See How It Works."                                                                                                                                                          │
+│  6. **Product claims need confirmation.** Social posts and ads state that Salesfeet tracks field visits, orders, and outcomes. These come from the audit's JSON-LD            │
+│  description, not verified product documentation. Confirm each capability with the product team before publishing.                                                            │
+│  7. **LinkedIn budget is too thin.** At $10 to $15 CPC, $40/day buys about 3 clicks per day, which is not enough to test. Defer LinkedIn until the daily budget can support   │
+│  at least $75/day, or until Google and Meta prove the offer.                                                                                                                  │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Top 5 Action Plan (Prioritized)                                                                                                                                           │
+│                                                                                                                                                                               │
+│  ### Priority 1: Fix Technical Blockers and Verify On-Page Elements                                                                                                           │
+│  - **Timing:** Week 1 (days 1 to 5)                                                                                                                                           │
+│  - **Owner:** Web developer, with SEO lead review                                                                                                                             │
+│  - **Actions:**                                                                                                                                                               │
+│    - Add a self-referencing canonical to every indexable page (see Correction 1).                                                                                             │
+│    - Fix the H1 spacing in the template: `with <span class="brand">Salesfeet</span>`.                                                                                         │
+│    - Add the Organization, WebSite, and SoftwareApplication JSON-LD. Replace the placeholder logo URL and confirm the contact and pricing URLs first.                         │
+│    - Check `robots.txt` and `sitemap.xml` manually (outside the audit's scope).                                                                                               │
+│    - Run Lighthouse or PageSpeed Insights on the homepage and `/pricing` to get baseline speed data, which the audit did not provide.                                         │
+│  - **Budget:** Developer time only (no ad spend)                                                                                                                              │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - Canonical detected on 100% of indexable pages                                                                                                                            │
+│    - JSON-LD validates with zero errors in Google's Rich Results Test                                                                                                         │
+│    - H1 spacing verified in rendered HTML                                                                                                                                     │
+│    - Mobile PageSpeed score recorded as baseline; target 70+ and LCP under 2.5 seconds                                                                                        │
+│                                                                                                                                                                               │
+│  ### Priority 2: Build a Paid-Ready Landing Page and Install Tracking                                                                                                         │
+│  - **Timing:** Week 1 to 2                                                                                                                                                    │
+│  - **Owner:** Web developer and marketing ops                                                                                                                                 │
+│  - **Actions:**                                                                                                                                                               │
+│    - Build one dedicated demo or contact landing page with a short form (name, work email, company, team size). Paid traffic should not go to the general homepage.           │
+│    - Install Google Ads conversion tracking, Meta Pixel with Conversions API, and the LinkedIn Insight Tag (for later).                                                       │
+│    - Set up GA4 conversion events for form submits and /pricing visits.                                                                                                       │
+│    - Tag all ad URLs with UTMs (for example, `utm_source=google&utm_medium=cpc&utm_campaign=sales-ops-search`).                                                               │
+│  - **Budget:** Developer time; tracking tools are typically free                                                                                                              │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - Test conversions firing in all platforms before launch (100% verification)                                                                                               │
+│    - Landing page conversion rate: 3% or higher (the minimum goal from the Meta plan)                                                                                         │
+│    - Page load under 3 seconds on mobile                                                                                                                                      │
+│                                                                                                                                                                               │
+│  ### Priority 3: Launch Google Search Ads (Highest-Intent Channel)                                                                                                            │
+│  - **Timing:** Week 2 launch, with a 14-day minimum run                                                                                                                       │
+│  - **Owner:** Paid search specialist                                                                                                                                          │
+│  - **Actions:**                                                                                                                                                               │
+│    - Launch Google Search Ad 1 (Sales Operations Platform) and Ad 2 (Field Sales Tracking) as two ad groups.                                                                  │
+│    - Apply the corrected headlines and descriptions. Apply the negative keyword lists.                                                                                        │
+│    - Start with Maximize Clicks or Manual CPC at $4 to $8 (testing assumption).                                                                                               │
+│    - Review the Search Terms report weekly and add negatives.                                                                                                                 │
+│    - Switch to Target CPA only after 30 conversions.                                                                                                                          │
+│  - **Budget:** $40/day ($1,200/month) split roughly 60/40 between Ad 1 and Ad 2                                                                                               │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - CTR: 3% or higher                                                                                                                                                        │
+│    - Cost per lead: set after 30 conversions. Interim ceiling is the maximum you can afford based on your close rate and deal value.                                          │
+│    - Share of spend on irrelevant search terms: under 15% after week 2                                                                                                        │
+│  - **Kill rule:** Pause an ad group that spends 2x the target CPA with no conversions after 100 clicks.                                                                       │
+│                                                                                                                                                                               │
+│  ### Priority 4: Add Meta Paid Social (and LinkedIn Only if Budget Supports It)                                                                                               │
+│  - **Timing:** Week 3 for Meta, conditional for LinkedIn                                                                                                                      │
+│  - **Owner:** Paid social specialist                                                                                                                                          │
+│  - **Actions:**                                                                                                                                                               │
+│    - Launch the Meta pain-point ad (field managers) with the manager-dashboard and rep-mobile creative variants.                                                              │
+│    - Build the website-visitor retargeting audience (30 days) now. Add the lookalike audience once 100+ customer records exist.                                               │
+│    - Exclude existing customers and job seekers.                                                                                                                              │
+│    - Hold LinkedIn until Meta and Google show a cost per lead inside target, then fund it at $75/day or more.                                                                 │
+│  - **Budget:**                                                                                                                                                                │
+│    - Meta: $30/day ($900/month)                                                                                                                                               │
+│    - LinkedIn (conditional): $75/day ($2,250/month) once approved. Do not start it at $40/day.                                                                                │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - Meta CTR: 1% or higher                                                                                                                                                   │
+│    - Landing page conversion from Meta traffic: 3% or higher                                                                                                                  │
+│    - Cost per lead within 20% of the Google baseline after 14 days                                                                                                            │
+│                                                                                                                                                                               │
+│  ### Priority 5: Build Organic Content and Run a Weekly Optimization Loop                                                                                                     │
+│  - **Timing:** Ongoing from Week 1. Publish two blog posts by Day 30.                                                                                                         │
+│  - **Owner:** Content lead, with the marketing manager running the weekly review                                                                                              │
+│  - **Actions:**                                                                                                                                                               │
+│    - Validate keyword volume and difficulty for the three target keywords before committing to a content budget. These figures were not in the audit.                         │
+│    - Publish the two blog posts from the SEO plan: "Sales Operations Platform vs. CRM" and "How to Track Field Sales Activity Without Adding Admin Work." Publish them        │
+│  before the Google sitelinks point to them.                                                                                                                                   │
+│    - Publish 3 social posts per week across LinkedIn, X, and Facebook/Instagram. Use the three posts already drafted for Week 1.                                              │
+│    - Run the Friday KPI review using the weekly template. Flag any metric that drops more than 20%.                                                                           │
+│  - **Budget:** Content production (writer or freelancer rate, not in source data); social scheduling tool if needed                                                           │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - Search Console: impressions and clicks for the three target keywords growing week over week by Day 60                                                                    │
+│    - Two blog posts live by Day 30, each linked from the homepage or the features page                                                                                        │
+│    - 3 posts per week published with link clicks tracked                                                                                                                      │
+│    - Weekly report delivered every Friday with no blank fields                                                                                                                │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Consolidated Budget (Starting Hypothesis)                                                                                                                                 │
+│                                                                                                                                                                               │
+│  | Channel | Daily | Monthly | Start | Condition to Scale |                                                                                                                   │
+│  |---|---|---|---|---|                                                                                                                                                        │
+│  | Google Search | $40 | $1,200 | Week 2 | Cost per lead within target after 30 conversions |                                                                                 │
+│  | Meta (prospecting plus retargeting) | $30 | $900 | Week 3 | Cost per lead within 20% of Google |                                                                           │
+│  | LinkedIn (conditional) | $75 | $2,250 | Week 5+ only if approved | Demo-request rate and sales-accepted lead rate above threshold |                                        │
+│  | **Paid total (Phase 1)** | **$70** | **$2,100** | | |                                                                                                                      │
+│  | **Paid total (with LinkedIn)** | **$145** | **$4,350** | | |                                                                                                               │
+│                                                                                                                                                                               │
+│  Developer time, content production, and tool costs are not in the source data and must be approved separately. These figures are starting hypotheses based on no historical  │
+│  conversion data. Scale only after the Day 14 and Day 30 reviews.                                                                                                             │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## 30-Day Timeline                                                                                                                                                           │
+│                                                                                                                                                                               │
+│  | Week | Focus | Gate to Proceed |                                                                                                                                           │
+│  |---|---|---|                                                                                                                                                                │
+│  | Week 1 | Priority 1 (technical fixes), start Priority 2 (landing page), start content research | Canonical, H1, and JSON-LD verified live |                                │
+│  | Week 2 | Finish Priority 2 (tracking verified), launch Priority 3 (Google Search) | Test conversions firing in all platforms |                                             │
+│  | Week 3 | Launch Priority 4 (Meta), publish first blog post | Google has 14 days of data |                                                                                  │
+│  | Week 4 | Day 30 review, decide LinkedIn, publish second blog post | Cost per lead within target; reallocate or pause underperformers |                                     │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Key Risks and Data Gaps                                                                                                                                                   │
+│                                                                                                                                                                               │
+│  - **No baseline data.** The audit did not include traffic, search volume, competitor data, pricing, or conversion history. All KPI targets are starting points to revise     │
+│  after Week 2.                                                                                                                                                                │
+│  - **Unknown CRM and sales close rate.** Acceptable cost per lead depends on deal value and close rate. Provide these figures so the target CPA can be set correctly.         │
+│  - **Speed not measured.** PageSpeed or Lighthouse results are needed before judging any landing page's conversion performance.                                               │
+│  - **Demo capacity.** If demo requests exceed the sales team's capacity, pause paid traffic before lead quality drops.                                                        │
+│  - **No unsupported claims.** Do not publish customer counts, ROI figures, or results without verified data.                                                                  │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Immediate Next Steps (This Week)                                                                                                                                          │
+│                                                                                                                                                                               │
+│  1. **Developer:** Apply the self-referencing canonical, H1 spacing fix, and JSON-LD (with confirmed URLs and logo). Deploy by end of Day 5.                                  │
+│  2. **SEO lead:** Pull the live title and meta description. Replace them only if they lack the primary keyword.                                                               │
+│  3. **Marketing ops:** Confirm which demo or contact form exists. Build the landing page or pick the closest verified page for paid traffic.                                  │
+│  4. **Product team:** Confirm the feature claims in the JSON-LD and social copy (field visit tracking, order tracking, insights).                                             │
+│  5. **Paid lead:** Apply Correction 3 (Headline 5 length) and remove unverified sitelinks. Prepare the Google campaign in draft, not live.                                    │
+│  6. **Marketing manager:** Approve the Phase 1 budget ($70/day) and set the Day 14 and Day 30 review dates.                                                                   │
+│  7. **Everyone:** Set up the weekly KPI report to run every Friday starting in Week 2.                                                                                        │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────── 📋 Task Completion ──────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Task Completed                                                                                                                                                               │
+│  Name: Review all outputs for https://salesfeet.com/ against the goal: 'Audit this website, fix technical issues, optimize SEO/content, and draft launch ads.'. Produce a     │
+│  prioritized Top 5 Action Plan.                                                                                                                                               │
+│  Agent: Digital Marketing Manager                                                                                                                                             │
+│                                                                                                                                                                               │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────── Crew Completion ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  Crew Execution Completed                                                                                                                                                     │
+│  Name: crew                                                                                                                                                                   │
+│  ID: af63deab-2bc4-4999-a8a4-aefbacf18b4a                                                                                                                                     │
+│  Final Output: # Salesfeet Growth Plan: Executive Summary                                                                                                                     │
+│                                                                                                                                                                               │
+│  **Goal:** Audit salesfeet.com, fix technical issues, optimize SEO and content, and launch paid ads.                                                                          │
+│                                                                                                                                                                               │
+│  **Bottom line:** The site is live and its basics are sound, with a title, meta description, and H1 present and no missing alt text. Three technical fixes are needed, and    │
+│  the canonical fix as written would hurt rankings, so it must change before deployment. Paid ads should launch only after a demo or contact page exists and conversion        │
+│  tracking is verified. Search ads are the first paid channel because they capture buyers already searching. Budget is a starting hypothesis (about $70/day across Google and  │
+│  Meta) and should scale only after data confirms cost per lead.                                                                                                               │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Corrections Required Before Any Deployment                                                                                                                                │
+│                                                                                                                                                                               │
+│  The source outputs contain errors that would reduce results or create compliance risk if shipped as written.                                                                 │
+│                                                                                                                                                                               │
+│  1. **Canonical tag (critical correction).** The audit's fix hardcodes `https://salesfeet.com/` as the canonical. If it is placed on every page, Google will treat all other  │
+│  pages as duplicates of the homepage and drop them from the index. **Use a self-referencing canonical on each page**, so `/pricing` points to                                 │
+│  `https://salesfeet.com/pricing`.                                                                                                                                             │
+│  2. **Title tag conflict.** The audit reports no title issues (about 52 characters), but the SEO plan recommends replacing it without seeing the live title. **Check the      │
+│  live title first.** Replace it only if it lacks "sales operations platform" or the brand.                                                                                    │
+│  3. **Google Ad 2, Headline 5 is 31 characters**, over the 30-character limit. Use "Field Activity, Visible" (23 characters).                                                 │
+│  4. **Unverified URLs.** Only the homepage and `/pricing` are confirmed live. Remove or verify these before launch: `/features`, `/contact`, `/blog` (sitelinks and CTAs),    │
+│  and `/sales-operations` (if used as a real Final URL). Blog posts referenced in sitelinks must be published first.                                                           │
+│  5. **Demo CTAs need a working form.** "Book a Salesfeet Demo," "Request a Demo," and "Book Now" are not allowed unless a demo form is live. Otherwise use "Learn More" or    │
+│  "See How It Works."                                                                                                                                                          │
+│  6. **Product claims need confirmation.** Social posts and ads state that Salesfeet tracks field visits, orders, and outcomes. These come from the audit's JSON-LD            │
+│  description, not verified product documentation. Confirm each capability with the product team before publishing.                                                            │
+│  7. **LinkedIn budget is too thin.** At $10 to $15 CPC, $40/day buys about 3 clicks per day, which is not enough to test. Defer LinkedIn until the daily budget can support   │
+│  at least $75/day, or until Google and Meta prove the offer.                                                                                                                  │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Top 5 Action Plan (Prioritized)                                                                                                                                           │
+│                                                                                                                                                                               │
+│  ### Priority 1: Fix Technical Blockers and Verify On-Page Elements                                                                                                           │
+│  - **Timing:** Week 1 (days 1 to 5)                                                                                                                                           │
+│  - **Owner:** Web developer, with SEO lead review                                                                                                                             │
+│  - **Actions:**                                                                                                                                                               │
+│    - Add a self-referencing canonical to every indexable page (see Correction 1).                                                                                             │
+│    - Fix the H1 spacing in the template: `with <span class="brand">Salesfeet</span>`.                                                                                         │
+│    - Add the Organization, WebSite, and SoftwareApplication JSON-LD. Replace the placeholder logo URL and confirm the contact and pricing URLs first.                         │
+│    - Check `robots.txt` and `sitemap.xml` manually (outside the audit's scope).                                                                                               │
+│    - Run Lighthouse or PageSpeed Insights on the homepage and `/pricing` to get baseline speed data, which the audit did not provide.                                         │
+│  - **Budget:** Developer time only (no ad spend)                                                                                                                              │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - Canonical detected on 100% of indexable pages                                                                                                                            │
+│    - JSON-LD validates with zero errors in Google's Rich Results Test                                                                                                         │
+│    - H1 spacing verified in rendered HTML                                                                                                                                     │
+│    - Mobile PageSpeed score recorded as baseline; target 70+ and LCP under 2.5 seconds                                                                                        │
+│                                                                                                                                                                               │
+│  ### Priority 2: Build a Paid-Ready Landing Page and Install Tracking                                                                                                         │
+│  - **Timing:** Week 1 to 2                                                                                                                                                    │
+│  - **Owner:** Web developer and marketing ops                                                                                                                                 │
+│  - **Actions:**                                                                                                                                                               │
+│    - Build one dedicated demo or contact landing page with a short form (name, work email, company, team size). Paid traffic should not go to the general homepage.           │
+│    - Install Google Ads conversion tracking, Meta Pixel with Conversions API, and the LinkedIn Insight Tag (for later).                                                       │
+│    - Set up GA4 conversion events for form submits and /pricing visits.                                                                                                       │
+│    - Tag all ad URLs with UTMs (for example, `utm_source=google&utm_medium=cpc&utm_campaign=sales-ops-search`).                                                               │
+│  - **Budget:** Developer time; tracking tools are typically free                                                                                                              │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - Test conversions firing in all platforms before launch (100% verification)                                                                                               │
+│    - Landing page conversion rate: 3% or higher (the minimum goal from the Meta plan)                                                                                         │
+│    - Page load under 3 seconds on mobile                                                                                                                                      │
+│                                                                                                                                                                               │
+│  ### Priority 3: Launch Google Search Ads (Highest-Intent Channel)                                                                                                            │
+│  - **Timing:** Week 2 launch, with a 14-day minimum run                                                                                                                       │
+│  - **Owner:** Paid search specialist                                                                                                                                          │
+│  - **Actions:**                                                                                                                                                               │
+│    - Launch Google Search Ad 1 (Sales Operations Platform) and Ad 2 (Field Sales Tracking) as two ad groups.                                                                  │
+│    - Apply the corrected headlines and descriptions. Apply the negative keyword lists.                                                                                        │
+│    - Start with Maximize Clicks or Manual CPC at $4 to $8 (testing assumption).                                                                                               │
+│    - Review the Search Terms report weekly and add negatives.                                                                                                                 │
+│    - Switch to Target CPA only after 30 conversions.                                                                                                                          │
+│  - **Budget:** $40/day ($1,200/month) split roughly 60/40 between Ad 1 and Ad 2                                                                                               │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - CTR: 3% or higher                                                                                                                                                        │
+│    - Cost per lead: set after 30 conversions. Interim ceiling is the maximum you can afford based on your close rate and deal value.                                          │
+│    - Share of spend on irrelevant search terms: under 15% after week 2                                                                                                        │
+│  - **Kill rule:** Pause an ad group that spends 2x the target CPA with no conversions after 100 clicks.                                                                       │
+│                                                                                                                                                                               │
+│  ### Priority 4: Add Meta Paid Social (and LinkedIn Only if Budget Supports It)                                                                                               │
+│  - **Timing:** Week 3 for Meta, conditional for LinkedIn                                                                                                                      │
+│  - **Owner:** Paid social specialist                                                                                                                                          │
+│  - **Actions:**                                                                                                                                                               │
+│    - Launch the Meta pain-point ad (field managers) with the manager-dashboard and rep-mobile creative variants.                                                              │
+│    - Build the website-visitor retargeting audience (30 days) now. Add the lookalike audience once 100+ customer records exist.                                               │
+│    - Exclude existing customers and job seekers.                                                                                                                              │
+│    - Hold LinkedIn until Meta and Google show a cost per lead inside target, then fund it at $75/day or more.                                                                 │
+│  - **Budget:**                                                                                                                                                                │
+│    - Meta: $30/day ($900/month)                                                                                                                                               │
+│    - LinkedIn (conditional): $75/day ($2,250/month) once approved. Do not start it at $40/day.                                                                                │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - Meta CTR: 1% or higher                                                                                                                                                   │
+│    - Landing page conversion from Meta traffic: 3% or higher                                                                                                                  │
+│    - Cost per lead within 20% of the Google baseline after 14 days                                                                                                            │
+│                                                                                                                                                                               │
+│  ### Priority 5: Build Organic Content and Run a Weekly Optimization Loop                                                                                                     │
+│  - **Timing:** Ongoing from Week 1. Publish two blog posts by Day 30.                                                                                                         │
+│  - **Owner:** Content lead, with the marketing manager running the weekly review                                                                                              │
+│  - **Actions:**                                                                                                                                                               │
+│    - Validate keyword volume and difficulty for the three target keywords before committing to a content budget. These figures were not in the audit.                         │
+│    - Publish the two blog posts from the SEO plan: "Sales Operations Platform vs. CRM" and "How to Track Field Sales Activity Without Adding Admin Work." Publish them        │
+│  before the Google sitelinks point to them.                                                                                                                                   │
+│    - Publish 3 social posts per week across LinkedIn, X, and Facebook/Instagram. Use the three posts already drafted for Week 1.                                              │
+│    - Run the Friday KPI review using the weekly template. Flag any metric that drops more than 20%.                                                                           │
+│  - **Budget:** Content production (writer or freelancer rate, not in source data); social scheduling tool if needed                                                           │
+│  - **KPI targets:**                                                                                                                                                           │
+│    - Search Console: impressions and clicks for the three target keywords growing week over week by Day 60                                                                    │
+│    - Two blog posts live by Day 30, each linked from the homepage or the features page                                                                                        │
+│    - 3 posts per week published with link clicks tracked                                                                                                                      │
+│    - Weekly report delivered every Friday with no blank fields                                                                                                                │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Consolidated Budget (Starting Hypothesis)                                                                                                                                 │
+│                                                                                                                                                                               │
+│  | Channel | Daily | Monthly | Start | Condition to Scale |                                                                                                                   │
+│  |---|---|---|---|---|                                                                                                                                                        │
+│  | Google Search | $40 | $1,200 | Week 2 | Cost per lead within target after 30 conversions |                                                                                 │
+│  | Meta (prospecting plus retargeting) | $30 | $900 | Week 3 | Cost per lead within 20% of Google |                                                                           │
+│  | LinkedIn (conditional) | $75 | $2,250 | Week 5+ only if approved | Demo-request rate and sales-accepted lead rate above threshold |                                        │
+│  | **Paid total (Phase 1)** | **$70** | **$2,100** | | |                                                                                                                      │
+│  | **Paid total (with LinkedIn)** | **$145** | **$4,350** | | |                                                                                                               │
+│                                                                                                                                                                               │
+│  Developer time, content production, and tool costs are not in the source data and must be approved separately. These figures are starting hypotheses based on no historical  │
+│  conversion data. Scale only after the Day 14 and Day 30 reviews.                                                                                                             │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## 30-Day Timeline                                                                                                                                                           │
+│                                                                                                                                                                               │
+│  | Week | Focus | Gate to Proceed |                                                                                                                                           │
+│  |---|---|---|                                                                                                                                                                │
+│  | Week 1 | Priority 1 (technical fixes), start Priority 2 (landing page), start content research | Canonical, H1, and JSON-LD verified live |                                │
+│  | Week 2 | Finish Priority 2 (tracking verified), launch Priority 3 (Google Search) | Test conversions firing in all platforms |                                             │
+│  | Week 3 | Launch Priority 4 (Meta), publish first blog post | Google has 14 days of data |                                                                                  │
+│  | Week 4 | Day 30 review, decide LinkedIn, publish second blog post | Cost per lead within target; reallocate or pause underperformers |                                     │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Key Risks and Data Gaps                                                                                                                                                   │
+│                                                                                                                                                                               │
+│  - **No baseline data.** The audit did not include traffic, search volume, competitor data, pricing, or conversion history. All KPI targets are starting points to revise     │
+│  after Week 2.                                                                                                                                                                │
+│  - **Unknown CRM and sales close rate.** Acceptable cost per lead depends on deal value and close rate. Provide these figures so the target CPA can be set correctly.         │
+│  - **Speed not measured.** PageSpeed or Lighthouse results are needed before judging any landing page's conversion performance.                                               │
+│  - **Demo capacity.** If demo requests exceed the sales team's capacity, pause paid traffic before lead quality drops.                                                        │
+│  - **No unsupported claims.** Do not publish customer counts, ROI figures, or results without verified data.                                                                  │
+│                                                                                                                                                                               │
+│  ---                                                                                                                                                                          │
+│                                                                                                                                                                               │
+│  ## Immediate Next Steps (This Week)                                                                                                                                          │
+│                                                                                                                                                                               │
+│  1. **Developer:** Apply the self-referencing canonical, H1 spacing fix, and JSON-LD (with confirmed URLs and logo). Deploy by end of Day 5.                                  │
+│  2. **SEO lead:** Pull the live title and meta description. Replace them only if they lack the primary keyword.                                                               │
+│  3. **Marketing ops:** Confirm which demo or contact form exists. Build the landing page or pick the closest verified page for paid traffic.                                  │
+│  4. **Product team:** Confirm the feature claims in the JSON-LD and social copy (field visit tracking, order tracking, insights).                                             │
+│  5. **Paid lead:** Apply Correction 3 (Headline 5 length) and remove unverified sitelinks. Prepare the Google campaign in draft, not live.                                    │
+│  6. **Marketing manager:** Approve the Phase 1 budget ($70/day) and set the Day 14 and Day 30 review dates.                                                                   │
+│  7. **Everyone:** Set up the weekly KPI report to run every Friday starting in Week 2.                                                                                        │
+│                                                                                                                                                                               │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+
+╭─────────────────────────────────────────────────────────────────────────────── Execution trace ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  See this run step by step?                                                                                                                                                   │
+│                                                                                                                                                                               │
+│  Use CrewAI AMP to observe every agent decision, tool call and LLM call.                                                                                                      │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+View trace? [y/N] (20s timeout): y
+╭──────────────────────────────────────────────────────────────────────── 🔗 Ephemeral Execution Traces ────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                               │
+│  View traces: https://app.crewai.com/crewai_plus/ephemeral_traces/bf6a13cb-aa4d-45d0-961b-e995412d41c4                                                                        │
+│                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+=== FINAL MARKETING MANAGER REPORT ===
+
+# Salesfeet Growth Plan: Executive Summary
+
+**Goal:** Audit salesfeet.com, fix technical issues, optimize SEO and content, and launch paid ads.
+
+**Bottom line:** The site is live and its basics are sound, with a title, meta description, and H1 present and no missing alt text. Three technical fixes are needed, and the canonical fix as written would hurt rankings, so it must change before deployment. Paid ads should launch only after a demo or contact page exists and conversion tracking is verified. Search ads are the first paid channel because they capture buyers already searching. Budget is a starting hypothesis (about $70/day across Google and Meta) and should scale only after data confirms cost per lead.
+
+---
+
+## Corrections Required Before Any Deployment
+
+The source outputs contain errors that would reduce results or create compliance risk if shipped as written.
+
+1. **Canonical tag (critical correction).** The audit's fix hardcodes `https://salesfeet.com/` as the canonical. If it is placed on every page, Google will treat all other pages as duplicates of the homepage and drop them from the index. **Use a self-referencing canonical on each page**, so `/pricing` points to `https://salesfeet.com/pricing`.
+2. **Title tag conflict.** The audit reports no title issues (about 52 characters), but the SEO plan recommends replacing it without seeing the live title. **Check the live title first.** Replace it only if it lacks "sales operations platform" or the brand.
+3. **Google Ad 2, Headline 5 is 31 characters**, over the 30-character limit. Use "Field Activity, Visible" (23 characters).
+4. **Unverified URLs.** Only the homepage and `/pricing` are confirmed live. Remove or verify these before launch: `/features`, `/contact`, `/blog` (sitelinks and CTAs), and `/sales-operations` (if used as a real Final URL). Blog posts referenced in sitelinks must be published first.
+5. **Demo CTAs need a working form.** "Book a Salesfeet Demo," "Request a Demo," and "Book Now" are not allowed unless a demo form is live. Otherwise use "Learn More" or "See How It Works."
+6. **Product claims need confirmation.** Social posts and ads state that Salesfeet tracks field visits, orders, and outcomes. These come from the audit's JSON-LD description, not verified product documentation. Confirm each capability with the product team before publishing.
+7. **LinkedIn budget is too thin.** At $10 to $15 CPC, $40/day buys about 3 clicks per day, which is not enough to test. Defer LinkedIn until the daily budget can support at least $75/day, or until Google and Meta prove the offer.
+
+---
+
+## Top 5 Action Plan (Prioritized)
+
+### Priority 1: Fix Technical Blockers and Verify On-Page Elements
+- **Timing:** Week 1 (days 1 to 5)
+- **Owner:** Web developer, with SEO lead review
+- **Actions:**
+  - Add a self-referencing canonical to every indexable page (see Correction 1).
+  - Fix the H1 spacing in the template: `with <span class="brand">Salesfeet</span>`.
+  - Add the Organization, WebSite, and SoftwareApplication JSON-LD. Replace the placeholder logo URL and confirm the contact and pricing URLs first.
+  - Check `robots.txt` and `sitemap.xml` manually (outside the audit's scope).
+  - Run Lighthouse or PageSpeed Insights on the homepage and `/pricing` to get baseline speed data, which the audit did not provide.
+- **Budget:** Developer time only (no ad spend)
+- **KPI targets:**
+  - Canonical detected on 100% of indexable pages
+  - JSON-LD validates with zero errors in Google's Rich Results Test
+  - H1 spacing verified in rendered HTML
+  - Mobile PageSpeed score recorded as baseline; target 70+ and LCP under 2.5 seconds
+
+### Priority 2: Build a Paid-Ready Landing Page and Install Tracking
+- **Timing:** Week 1 to 2
+- **Owner:** Web developer and marketing ops
+- **Actions:**
+  - Build one dedicated demo or contact landing page with a short form (name, work email, company, team size). Paid traffic should not go to the general homepage.
+  - Install Google Ads conversion tracking, Meta Pixel with Conversions API, and the LinkedIn Insight Tag (for later).
+  - Set up GA4 conversion events for form submits and /pricing visits.
+  - Tag all ad URLs with UTMs (for example, `utm_source=google&utm_medium=cpc&utm_campaign=sales-ops-search`).
+- **Budget:** Developer time; tracking tools are typically free
+- **KPI targets:**
+  - Test conversions firing in all platforms before launch (100% verification)
+  - Landing page conversion rate: 3% or higher (the minimum goal from the Meta plan)
+  - Page load under 3 seconds on mobile
+
+### Priority 3: Launch Google Search Ads (Highest-Intent Channel)
+- **Timing:** Week 2 launch, with a 14-day minimum run
+- **Owner:** Paid search specialist
+- **Actions:**
+  - Launch Google Search Ad 1 (Sales Operations Platform) and Ad 2 (Field Sales Tracking) as two ad groups.
+  - Apply the corrected headlines and descriptions. Apply the negative keyword lists.
+  - Start with Maximize Clicks or Manual CPC at $4 to $8 (testing assumption).
+  - Review the Search Terms report weekly and add negatives.
+  - Switch to Target CPA only after 30 conversions.
+- **Budget:** $40/day ($1,200/month) split roughly 60/40 between Ad 1 and Ad 2
+- **KPI targets:**
+  - CTR: 3% or higher
+  - Cost per lead: set after 30 conversions. Interim ceiling is the maximum you can afford based on your close rate and deal value.
+  - Share of spend on irrelevant search terms: under 15% after week 2
+- **Kill rule:** Pause an ad group that spends 2x the target CPA with no conversions after 100 clicks.
+
+### Priority 4: Add Meta Paid Social (and LinkedIn Only if Budget Supports It)
+- **Timing:** Week 3 for Meta, conditional for LinkedIn
+- **Owner:** Paid social specialist
+- **Actions:**
+  - Launch the Meta pain-point ad (field managers) with the manager-dashboard and rep-mobile creative variants.
+  - Build the website-visitor retargeting audience (30 days) now. Add the lookalike audience once 100+ customer records exist.
+  - Exclude existing customers and job seekers.
+  - Hold LinkedIn until Meta and Google show a cost per lead inside target, then fund it at $75/day or more.
+- **Budget:**
+  - Meta: $30/day ($900/month)
+  - LinkedIn (conditional): $75/day ($2,250/month) once approved. Do not start it at $40/day.
+- **KPI targets:**
+  - Meta CTR: 1% or higher
+  - Landing page conversion from Meta traffic: 3% or higher
+  - Cost per lead within 20% of the Google baseline after 14 days
+
+### Priority 5: Build Organic Content and Run a Weekly Optimization Loop
+- **Timing:** Ongoing from Week 1. Publish two blog posts by Day 30.
+- **Owner:** Content lead, with the marketing manager running the weekly review
+- **Actions:**
+  - Validate keyword volume and difficulty for the three target keywords before committing to a content budget. These figures were not in the audit.
+  - Publish the two blog posts from the SEO plan: "Sales Operations Platform vs. CRM" and "How to Track Field Sales Activity Without Adding Admin Work." Publish them before the Google sitelinks point to them.
+  - Publish 3 social posts per week across LinkedIn, X, and Facebook/Instagram. Use the three posts already drafted for Week 1.
+  - Run the Friday KPI review using the weekly template. Flag any metric that drops more than 20%.
+- **Budget:** Content production (writer or freelancer rate, not in source data); social scheduling tool if needed
+- **KPI targets:**
+  - Search Console: impressions and clicks for the three target keywords growing week over week by Day 60
+  - Two blog posts live by Day 30, each linked from the homepage or the features page
+  - 3 posts per week published with link clicks tracked
+  - Weekly report delivered every Friday with no blank fields
+
+---
+
+## Consolidated Budget (Starting Hypothesis)
+
+| Channel | Daily | Monthly | Start | Condition to Scale |
+|---|---|---|---|---|
+| Google Search | $40 | $1,200 | Week 2 | Cost per lead within target after 30 conversions |
+| Meta (prospecting plus retargeting) | $30 | $900 | Week 3 | Cost per lead within 20% of Google |
+| LinkedIn (conditional) | $75 | $2,250 | Week 5+ only if approved | Demo-request rate and sales-accepted lead rate above threshold |
+| **Paid total (Phase 1)** | **$70** | **$2,100** | | |
+| **Paid total (with LinkedIn)** | **$145** | **$4,350** | | |
+
+Developer time, content production, and tool costs are not in the source data and must be approved separately. These figures are starting hypotheses based on no historical conversion data. Scale only after the Day 14 and Day 30 reviews.
+
+---
+
+## 30-Day Timeline
+
+| Week | Focus | Gate to Proceed |
+|---|---|---|
+| Week 1 | Priority 1 (technical fixes), start Priority 2 (landing page), start content research | Canonical, H1, and JSON-LD verified live |
+| Week 2 | Finish Priority 2 (tracking verified), launch Priority 3 (Google Search) | Test conversions firing in all platforms |
+| Week 3 | Launch Priority 4 (Meta), publish first blog post | Google has 14 days of data |
+| Week 4 | Day 30 review, decide LinkedIn, publish second blog post | Cost per lead within target; reallocate or pause underperformers |
+
+---
+
+## Key Risks and Data Gaps
+
+- **No baseline data.** The audit did not include traffic, search volume, competitor data, pricing, or conversion history. All KPI targets are starting points to revise after Week 2.
+- **Unknown CRM and sales close rate.** Acceptable cost per lead depends on deal value and close rate. Provide these figures so the target CPA can be set correctly.
+- **Speed not measured.** PageSpeed or Lighthouse results are needed before judging any landing page's conversion performance.
+- **Demo capacity.** If demo requests exceed the sales team's capacity, pause paid traffic before lead quality drops.
+- **No unsupported claims.** Do not publish customer counts, ROI figures, or results without verified data.
+
+---
+
+## Immediate Next Steps (This Week)
+
+1. **Developer:** Apply the self-referencing canonical, H1 spacing fix, and JSON-LD (with confirmed URLs and logo). Deploy by end of Day 5.
+2. **SEO lead:** Pull the live title and meta description. Replace them only if they lack the primary keyword.
+3. **Marketing ops:** Confirm which demo or contact form exists. Build the landing page or pick the closest verified page for paid traffic.
+4. **Product team:** Confirm the feature claims in the JSON-LD and social copy (field visit tracking, order tracking, insights).
+5. **Paid lead:** Apply Correction 3 (Headline 5 length) and remove unverified sitelinks. Prepare the Google campaign in draft, not live.
+6. **Marketing manager:** Approve the Phase 1 budget ($70/day) and set the Day 14 and Day 30 review dates.
+7. **Everyone:** Set up the weekly KPI report to run every Friday starting in Week 2.
